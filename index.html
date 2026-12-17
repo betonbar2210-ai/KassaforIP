@@ -20,7 +20,7 @@
                 <a href="#pricing">Тарифы</a>
                 <a href="#contacts">Контакты</a>
             </nav>
-            <a href="downloads/kassaforip.zip" class="btn btn-accent header-btn" target="_blank">Скачать</a>
+            <a href="downloads/windows.zip" class="btn btn-accent header-btn" target="_blank">Скачать</a>
             <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
         </div>
     </header>
@@ -29,7 +29,9 @@
             <h1 class="hero-title">Онлайн-касса для вашего бизнеса</h1>
             <p class="hero-subtitle">Простая и надёжная POS-система для розничных магазинов. Маркировка, интеграция с ККТ АТОЛ, складской учёт, аналитика продаж. Без доплат.</p>
             <div class="hero-buttons">
-                <a href="https://disk.yandex.ru/d/IgqA10-l0f3H9w" class="btn btn-accent btn-lg" target="_blank">Скачать бесплатно</a>
+                <button id="openDownloads" class="download-btn">
+                    Скачать бесплатно
+                </button>
                 <a href="#features" class="btn btn-outline btn-lg">Подробнее</a>
             </div>
         </div>
@@ -137,7 +139,26 @@
         <img src="" alt="" class="lightbox-img" id="lightbox-img">
         <div class="lightbox-caption" id="lightbox-caption"></div>
     </div>
+    <div id="downloadsModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
 
+            <h2 class="modal-title">Скачать Касса Онлайн</h2>
+            <p class="modal-subtitle">Выберите нужный файл</p>
+
+            <div class="file-list">
+                <!-- Установщик Windows -->
+                <a href="downloads/windows.zip" download class="file-item">
+                    <div class="file-icon">📦</div>
+                    <div class="file-info">
+                        <div class="file-name">Установщик для Windows</div>
+                        <div class="file-size">ZIP • последняя версия</div>
+                    </div>
+                    <div class="file-download">⬇️</div>
+                </a>
+            </div>
+        </div>
+    </div>
     <script src="js/script.js"></script>
 </body>
 </html>
