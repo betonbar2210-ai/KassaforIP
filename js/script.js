@@ -106,3 +106,50 @@ document.querySelectorAll(".feature-card, .instruction-card, .pricing-card, .scr
         if (e.key === "ArrowRight") navigate(1);
     });
 })();
+
+// ===== Модальное окно скачивания =====
+(function() {
+    const modal = document.getElementById('downloadsModal');
+    if (!modal) return;
+
+    const openBtns = [
+        document.getElementById('openDownloads'),
+        document.getElementById('openDownloadsHeader'),
+        document.querySelector('[data-open-modal]')
+    ].filter(Boolean);
+
+    const closeBtn = document.getElementById('closeModal');
+
+    // Открыть
+    openBtns.forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+    });
+
+    // Закрыть по крестику
+    if (closeBtn) {
+        closeBtn.addEventListener('click', function() {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+    }
+
+    // Закрыть по клику на фон
+    modal.addEventListener('click', function(e) {
+        if (e.target === modal) {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    });
+
+    // Закрыть по Escape
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal.classList.contains('active')) {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    });
+})();
