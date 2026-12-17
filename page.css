@@ -1,0 +1,56 @@
+/* Стили для информационных страниц */
+
+.page-main {
+  padding: 100px 0 60px;
+  min-height: calc(100vh - 140px);
+}
+
+.page-content {
+  max-width: 800px;
+}
+
+.page-content h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.page-date {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.page-content h2 {
+  font-size: 1.3rem;
+  margin-top: 36px;
+  margin-bottom: 12px;
+  color: var(--accent-cyan);
+}
+
+.page-content p {
+  margin-bottom: 14px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.page-content ul {
+  margin-bottom: 14px;
+  padding-left: 24px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.page-content li {
+  margin-bottom: 6px;
+}
+
+.page-content a {
+  color: var(--accent-cyan);
+  text-decoration: none;
+}
+
+.page-content a:hover {
+  text-decoration: underline;
+}

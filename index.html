@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Касса Онлайн - POS-система для вашего бизнеса</title>
+    <meta name="description" content="Онлайн-касса для розничных магазинов. Маркировка «Честный ЗНАК» без доплат, интеграция с ККТ АТОЛ, складской учёт, аналитика продаж.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=1">
+    <link rel="icon" type="image/png" href="favicon.png?v=1">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">&#x2398; Касса Онлайн</a>
+            <nav class="nav" id="nav">
+                <a href="#features">Возможности</a>
+                <a href="#screenshots">Скриншоты</a>
+                <a href="#instructions">Инструкции</a>
+                <a href="#pricing">Тарифы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <a href="https://disk.yandex.ru/d/oyOTYB3QgLpnfA" class="btn btn-accent header-btn" target="_blank">Скачать</a>
+            <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container hero-inner">
+            <h1 class="hero-title">Онлайн-касса для вашего бизнеса</h1>
+            <p class="hero-subtitle">Простая и надёжная POS-система для розничных магазинов. Маркировка, интеграция с ККТ АТОЛ, складской учёт, аналитика продаж. Без доплат.</p>
+            <div class="hero-buttons">
+                <a href="https://disk.yandex.ru/d/IgqA10-l0f3H9w" class="btn btn-accent btn-lg" target="_blank">Скачать бесплатно</a>
+                <a href="#features" class="btn btn-outline btn-lg">Подробнее</a>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="features">
+        <div class="container">
+            <h2 class="section-title">Возможности</h2>
+            <div class="features-grid">
+                <div class="feature-card"><div class="feature-icon">&#x1F4B3;</div><h3>Кассовая панель</h3><p>Продажа товаров, штрихкоды, весовые товары, отложенные чеки.</p></div>
+                <div class="feature-card"><div class="feature-icon">&#x1F5A8;</div><h3>ККТ АТОЛ</h3><p>Фискализация чеков, поддержка драйвера fptr10.dll, эмулятор для тестирования.</p></div>
+                <div class="feature-card"><div class="feature-icon">&#x1F4E6;</div><h3>Склад</h3><p>Приход от поставщиков, списание, инвентаризация, составные товары с техкартами.</p></div>
+                <div class="feature-card"><div class="feature-icon">&#x1F4CA;</div><h3>Аналитика</h3><p>Отчёты по продажам, выручка, статистика по категориям и товарам.</p></div>
+                <div class="feature-card"><div class="feature-icon">&#x1F512;</div><h3>Безопасность</h3><p>Изоляция данных по компаниям, подписка, резервное копирование.</p></div>
+                <div class="feature-card"><div class="feature-icon">&#x1F4BB;</div><h3>Удобный интерфейс</h3><p>Тёмная тема, адаптивный дизайн, интуитивная навигация.</p></div>
+                <div class="feature-card feature-card-highlight"><div class="feature-icon">&#x1F3F5;&#xFE0F;</div><h3>Маркировка «Честный ЗНАК»</h3><p>Полная поддержка маркированных товаров: сканирование DataMatrix, проверка кодов, фискализация. Входит в тариф — никаких доплат.</p></div>
+            </div>
+        </div>
+    </section>
+    <section class="section section-alt" id="screenshots">
+        <div class="container">
+            <h2 class="section-title">Интерфейс</h2>
+            <p class="section-subtitle">Интуитивный интерфейс для кассира и администратора</p>
+            <div class="screenshots-grid">
+                <a href="images/menukassa.png" class="screenshot-link" data-caption="Кассовая панель">
+                    <img src="images/menukassa.png" alt="Кассовая панель" class="screenshot-img">
+                </a>
+                <a href="images/tovar.png" class="screenshot-link" data-caption="Каталог товаров">
+                    <img src="images/tovar.png" alt="Каталог товаров" class="screenshot-img">
+                </a>
+                <a href="images/analitic.png" class="screenshot-link" data-caption="Аналитика продаж">
+                    <img src="images/analitic.png" alt="Аналитика продаж" class="screenshot-img">
+                </a>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="instructions">
+        <div class="container">
+            <h2 class="section-title">Инструкции</h2>
+            <p class="section-subtitle">От установки до первого чека — четыре шага</p>
+            <div class="instructions-grid">
+                <div class="instruction-card"><h3>1. Установка</h3><p>Скачайте установщик и запустите его. Программа встанет в <code>C:\Kassa</code>, спросит порт (обычно 8000) и зарегистрирует службу Windows: касса будет подниматься вместе с компьютером.</p></div>
+                <div class="instruction-card"><h3>2. Первый запуск</h3><p>Откройте ярлык «Касса онлайн». Мастер попросит реквизиты ИП, логин владельца и PIN из четырёх цифр, а затем покажет код восстановления — сохраните его. Сразу начнётся пробный срок 14 дней.</p></div>
+                <div class="instruction-card"><h3>3. Настройка кассы</h3><p>Подключите ККТ АТОЛ и укажите путь к <code>fptr10.dll</code>, добавьте товары и категории. Без ККТ можно потренироваться: эмулятор уже включён.</p></div>
+                <div class="instruction-card"><h3>4. Лицензия и копии</h3><p>После оплаты загрузите файл <code>license.key</code> на странице «Подписка» — доступ продлится без перезапуска. Копию базы <code>db.sqlite3</code> сохраняйте на отдельный носитель.</p></div>
+            </div>
+            <div class="requirements">
+                <h3>Что нужно для работы</h3>
+                <ul>
+                    <li>Windows 10 или 11, 64-бит;</li>
+                    <li>4 ГБ оперативной памяти и около 300 МБ на диске (плюс место под базу и копии);</li>
+                    <li>браузер Chrome, Edge или Firefox;</li>
+                    <li>ККТ АТОЛ с драйвером <code>fptr10.dll</code> — по желанию, для тренировки есть эмулятор;</li>
+                    <li>интернет — для проверки кодов маркировки и отправки писем.</li>
+                </ul>
+            </div>
+            <p class="section-subtitle" style="margin-top:2rem">Подробная инструкция поставляется вместе с программой.</p>
+        </div>
+    </section>
+    <section class="section section-alt" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Тарифы</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card"><h3>Пробный</h3><div class="price">0 ₽</div><div class="price-period">14 дней</div><ul class="pricing-features"><li>Все функции кассы</li><li>Складской учёт</li><li>Аналитика</li><li>ККТ АТОЛ</li><li>Маркировка «Честный ЗНАК»</li></ul></div>
+                <div class="pricing-card pricing-card-highlight"><div class="pricing-badge">Популярный</div><h3>Годовой</h3><div class="price">5 000 ₽</div><div class="price-period">в год</div><ul class="pricing-features"><li>Все функции кассы</li><li>Приоритетная поддержка</li><li>Безлимитное использование</li><li>Резервное копирование</li><li>Маркировка без доплат</li></ul></div>
+                <div class="pricing-card"><h3>Несколько точек</h3><div class="price">по запросу</div><div class="price-period">каждая касса — отдельная установка</div><ul class="pricing-features"><li>Свой ИНН на каждой точке</li><li>Общая поддержка и счёт</li><li>Помощь с переносом данных</li><li>Обучение персонала</li></ul><a href="#contacts" class="btn btn-outline">Связаться</a></div>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts-grid">
+                <div class="contact-info">
+                    <div class="contact-item"><strong>Email</strong><a href="mailto:betonbar@bk.ru">betonbar@bk.ru</a></div>
+                    <div class="contact-item"><strong>Телефон</strong><a href="tel:+79096619933">+7 (909) 661-99-33</a></div>
+                    <div class="contact-item"><strong>Час работы</strong><span>Пн-Пт: 9:00 - 18:00 (МСК)</span></div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <input type="text" name="name" placeholder="Ваше имя" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <textarea name="message" placeholder="Сообщение" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-accent">Отправить</button>
+                    <p class="contact-note">Кнопка откроет ваш почтовый клиент. Если он не настроен — напишите на <a href="mailto:betonbar@bk.ru">betonbar@bk.ru</a>.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Касса Онлайн. Все права защищены.</p>
+            <div class="footer-links">
+                <a href="terms.html">Пользовательское соглашение</a>
+                <a href="privacy.html">Политика конфиденциальности</a>
+                <a href="license.html">Лицензионное соглашение</a>
+            </div>
+            <a href="https://disk.yandex.ru/d/oyOTYB3QgLpnfA" target="_blank">Скачать приложение</a>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev">&#8249;</button>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next">&#8250;</button>
+        <img src="" alt="" class="lightbox-img" id="lightbox-img">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
